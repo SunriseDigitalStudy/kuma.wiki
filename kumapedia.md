@@ -2,6 +2,4 @@
 
 ○リポジトリーが cloneできない場合、sshではなく**https**でcloneしてみる。
 
-○Vagrant起動・終了コマンド
-
-　　**$ vagrant halt**
+○Vagrant起動・終了コマンド　**$ vagrant halt**
